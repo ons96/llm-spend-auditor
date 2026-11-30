@@ -41,7 +41,7 @@
    "variant": true
   },
   "claude-haiku-5-5-max": {
-   "aa_index": 36,
+   "aa_index": 37,
    "context": "1M",
    "creator": "",
    "name": "Claude Haiku 5.5 Max",
@@ -73,7 +73,7 @@
    "variant": false
   },
   "deepseek-v4-1-flash-1017-max": {
-   "aa_index": 33,
+   "aa_index": 32,
    "context": "1M",
    "creator": "",
    "name": "DeepSeek V4.1 Flash 1017 Max",
@@ -88,6 +88,14 @@
    "slug": "deepseek-v4-pro-0813-max",
    "variant": false
   },
+  "ernie-5-5-flash-preview": {
+   "aa_index": 31,
+   "context": "1M",
+   "creator": "",
+   "name": "ERNIE 5.5 Flash Preview",
+   "slug": "ernie-5-5-flash-preview",
+   "variant": false
+  },
   "gemini-3-5-flash-lite": {
    "aa_index": 12,
    "context": "1M",
@@ -97,7 +105,7 @@
    "variant": false
   },
   "gemini-4-argon-high": {
-   "aa_index": 50,
+   "aa_index": 51,
    "context": "1M",
    "creator": "",
    "name": "Gemini 4 Argon High",
@@ -121,11 +129,19 @@
    "variant": false
   },
   "gemini-4-neon-xhigh": {
-   "aa_index": 61,
+   "aa_index": 62,
    "context": "1M",
    "creator": "",
    "name": "Gemini 4 Neon Xhigh",
    "slug": "gemini-4-neon-xhigh",
+   "variant": false
+  },
+  "gemma-4-26b-a4b-reasoning": {
+   "aa_index": 4,
+   "context": "256k",
+   "creator": "",
+   "name": "Gemma 4 26B A4B Reasoning",
+   "slug": "gemma-4-26b-a4b-reasoning",
    "variant": false
   },
   "gemma-4-31b-reasoning": {
@@ -144,12 +160,12 @@
    "slug": "gemma-4-e4b-reasoning",
    "variant": false
   },
-  "glm-5-3-flash": {
+  "glm-5-3-flash-max": {
    "aa_index": 28,
    "context": "1M",
    "creator": "",
-   "name": "GLM-5.3-Flash",
-   "slug": "glm-5-3-flash",
+   "name": "GLM-5.3-Flash Max",
+   "slug": "glm-5-3-flash-max",
    "variant": false
   },
   "glm-5-3-max": {
@@ -200,30 +216,6 @@
    "slug": "gpt-oss-120b-high",
    "variant": false
   },
-  "granite-4-2-30b": {
-   "aa_index": 6,
-   "context": "131k",
-   "creator": "",
-   "name": "Granite 4.2 30B",
-   "slug": "granite-4-2-30b",
-   "variant": false
-  },
-  "granite-4-2-3b": {
-   "aa_index": 5,
-   "context": "131k",
-   "creator": "",
-   "name": "Granite 4.2 3B",
-   "slug": "granite-4-2-3b",
-   "variant": false
-  },
-  "granite-4-2-8b": {
-   "aa_index": 5,
-   "context": "131k",
-   "creator": "",
-   "name": "Granite 4.2 8B",
-   "slug": "granite-4-2-8b",
-   "variant": false
-  },
   "grok-4-7-xhigh": {
    "aa_index": 35,
    "context": "500k",
@@ -249,7 +241,7 @@
    "variant": false
   },
   "inkling-xhigh": {
-   "aa_index": 12,
+   "aa_index": 13,
    "context": "1M",
    "creator": "",
    "name": "Inkling Xhigh",
@@ -329,7 +321,7 @@
    "variant": false
   },
   "kimi-k3-1-pro": {
-   "aa_index": 46,
+   "aa_index": 47,
    "context": "1M",
    "creator": "",
    "name": "Kimi K3.1 Pro",
@@ -358,6 +350,22 @@
    "creator": "",
    "name": "Ling 3.1 Flash 1019",
    "slug": "ling-3-1-flash-1019",
+   "variant": false
+  },
+  "ling-3-2-air": {
+   "aa_index": 23,
+   "context": "1M",
+   "creator": "",
+   "name": "Ling-3.2-air",
+   "slug": "ling-3-2-air",
+   "variant": false
+  },
+  "mi-dm-k-3-0-pro": {
+   "aa_index": 11,
+   "context": "262k",
+   "creator": "",
+   "name": "Mi:dm K 3.0 Pro",
+   "slug": "mi-dm-k-3-0-pro",
    "variant": false
   },
   "mimo-v2-6-flash": {
@@ -504,6 +512,14 @@
    "slug": "nvidia-nemotron-3-nano-4b",
    "variant": false
   },
+  "quasar-1-2-358b-max-based-on-glm-5-3": {
+   "aa_index": 23,
+   "context": "1M",
+   "creator": "",
+   "name": "Quasar 1.2 358B Max, Based on GLM-5.3",
+   "slug": "quasar-1-2-358b-max-based-on-glm-5-3",
+   "variant": true
+  },
   "qwen3-8-27b-xhigh": {
    "aa_index": 20,
    "context": "256k",
@@ -513,7 +529,7 @@
    "variant": false
   },
   "qwen3-8-flash-next": {
-   "aa_index": 29,
+   "aa_index": 28,
    "context": "256k",
    "creator": "",
    "name": "Qwen3.8-Flash-Next",
@@ -536,6 +552,14 @@
    "slug": "solar-pro-4",
    "variant": false
   },
+  "step-5": {
+   "aa_index": 40,
+   "context": "1M",
+   "creator": "",
+   "name": "Step 5",
+   "slug": "step-5",
+   "variant": false
+  },
   "step-5-preview": {
    "aa_index": 29,
    "context": "1M",
@@ -553,7 +577,7 @@
    "variant": false
   }
  },
- "scraped_at": "2026-11-23",
- "scraped_rows": 69,
+ "scraped_at": "2026-11-30",
+ "scraped_rows": 72,
  "source": "https://artificialanalysis.ai/leaderboards/models"
 }
