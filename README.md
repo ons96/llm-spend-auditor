@@ -3,7 +3,13 @@
 Estimate what an LLM workload costs today, which cheaper models meet the same
 needs, and exactly how much quality each saving costs.
 
-Live: https://ons96.github.io/llm-spend-auditor/
+Live: https://ons96.github.io/llm-spend-auditor/ (canonical)
+Mirror: https://llm-spend-auditor-y2etcb.freebuff.site
+
+The GitHub Pages copy is canonical: the weekly refresh workflow commits new
+data and Pages serves it. The Freebuff mirror is a static snapshot of the same
+files, so it goes stale until `index.html`, `audit.js` and `data/*.json` are
+re-uploaded there.
 
 Status: Weekend 4 in progress. The static UI is live, the first real
 self-audit is published in `docs/self-audit-2026-11.md`, the writeup is in
