@@ -75,7 +75,7 @@
     "monthly_input_m": 50,
     "monthly_output_m": 55,
     "needs": [],
-    "current_model": "minimax-m3"
+    "current_model": "minimax-m3-1-flash"
   },
   {
     "id": "hobbyist",
