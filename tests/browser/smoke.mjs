@@ -194,8 +194,10 @@ async function runSuite(browser, engineName) {
   await page.close();
 
   // Hash restore on a fresh page.
-  const shared = await open({ label: "hash", hash: "#model=minimax-m3&input=50&output=55&needs=" });
-  check(await shared.page.inputValue("#model") === "minimax-m3", "hash: model");
+  // The translation preset moved to M3.1 Flash when AA dropped M3 from its
+  // leaderboard; a hash naming the old model no longer maps to the preset.
+  const shared = await open({ label: "hash", hash: "#model=minimax-m3-1-flash&input=50&output=55&needs=" });
+  check(await shared.page.inputValue("#model") === "minimax-m3-1-flash", "hash: model");
   check(await shared.page.inputValue("#preset") === "translation", "hash: preset");
   const sharedRows = await table(shared.page);
   // Compare against the engine instead of a frozen "+17 pts": the price/scores
