@@ -1,0 +1,29 @@
+name: Smoke
+
+# Checks the deployed dashboard, not the working tree. ui-check.yml already
+# drives the page in a browser locally; this catches what breaks after deploy:
+# a refresh job publishing an empty file, a deploy that never landed, a page
+# that lost its title.
+#
+# Schedule only. It does not gate merges, and it must not: a red smoke on a
+# branch you are mid-change on is noise.
+
+on:
+  schedule:
+    - cron: "37 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: smoke
+  cancel-in-progress: true
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Live smoke
+        run: bash scripts/smoke.sh
