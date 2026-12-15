@@ -16,6 +16,14 @@
    "slug": "agnes-2-5-pro-theta",
    "variant": false
   },
+  "amazon-ergo": {
+   "aa_index": 38,
+   "context": "1M",
+   "creator": "",
+   "name": "Amazon Ergo",
+   "slug": "amazon-ergo",
+   "variant": false
+  },
   "apodex-1-1": {
    "aa_index": 14,
    "context": "256k",
@@ -31,6 +39,14 @@
    "name": "Beam 1.0",
    "slug": "beam-1-0",
    "variant": false
+  },
+  "beam-2-0": {
+   "aa_index": 31,
+   "context": "1M",
+   "creator": "",
+   "name": "Beam 2.0 (Pre-RL Checkpoint)",
+   "slug": "beam-2-0",
+   "variant": true
   },
   "claude-fable-5-2-max-default-fallback": {
    "aa_index": 65,
@@ -168,12 +184,12 @@
    "slug": "glm-5-3-flash-max",
    "variant": false
   },
-  "glm-5-3-max": {
-   "aa_index": 32,
+  "glm-5-4-max": {
+   "aa_index": 42,
    "context": "1M",
    "creator": "",
-   "name": "GLM-5.3 Max",
-   "slug": "glm-5-3-max",
+   "name": "GLM-5.4 Max",
+   "slug": "glm-5-4-max",
    "variant": false
   },
   "gpt-6-1-terra-max": {
@@ -184,20 +200,20 @@
    "slug": "gpt-6-1-terra-max",
    "variant": false
   },
-  "gpt-6-2-astra-max": {
-   "aa_index": 62,
-   "context": "1M",
-   "creator": "",
-   "name": "GPT-6.2 Astra Max",
-   "slug": "gpt-6-2-astra-max",
-   "variant": false
-  },
   "gpt-6-2-sol-max": {
    "aa_index": 57,
    "context": "1M",
    "creator": "",
    "name": "GPT-6.2 Sol Max",
    "slug": "gpt-6-2-sol-max",
+   "variant": false
+  },
+  "gpt-6-3-astra-max": {
+   "aa_index": 64,
+   "context": "1M",
+   "creator": "",
+   "name": "GPT-6.3 Astra Max",
+   "slug": "gpt-6-3-astra-max",
    "variant": false
   },
   "gpt-6-luna-max": {
@@ -344,20 +360,20 @@
    "slug": "lfm3-vl-2b",
    "variant": false
   },
-  "ling-3-1-flash-1019": {
-   "aa_index": 30,
-   "context": "1M",
-   "creator": "",
-   "name": "Ling 3.1 Flash 1019",
-   "slug": "ling-3-1-flash-1019",
-   "variant": false
-  },
   "ling-3-2-air": {
    "aa_index": 23,
    "context": "1M",
    "creator": "",
    "name": "Ling-3.2-air",
    "slug": "ling-3-2-air",
+   "variant": false
+  },
+  "ling-3-2-flash": {
+   "aa_index": 33,
+   "context": "1M",
+   "creator": "",
+   "name": "Ling 3.2 Flash",
+   "slug": "ling-3-2-flash",
    "variant": false
   },
   "mi-dm-k-3-0-pro": {
@@ -384,12 +400,12 @@
    "slug": "mimo-v2-6-pro",
    "variant": false
   },
-  "minimax-m3": {
-   "aa_index": 19,
-   "context": "1M",
+  "minicpm5-15b-a2-5b": {
+   "aa_index": 11,
+   "context": "524k",
    "creator": "",
-   "name": "MiniMax-M3",
-   "slug": "minimax-m3",
+   "name": "MiniCPM5-15B-A2.5B",
+   "slug": "minicpm5-15b-a2-5b",
    "variant": false
   },
   "minimax-m3-1-flash": {
@@ -398,6 +414,14 @@
    "creator": "",
    "name": "MiniMax-M3.1-Flash",
    "slug": "minimax-m3-1-flash",
+   "variant": false
+  },
+  "minimax-m4-max": {
+   "aa_index": 47,
+   "context": "1M",
+   "creator": "",
+   "name": "MiniMax-M4 Max",
+   "slug": "minimax-m4-max",
    "variant": false
   },
   "mistral-large-4-high": {
@@ -424,12 +448,12 @@
    "slug": "mistral-small-4-reasoning",
    "variant": false
   },
-  "muse-ember-max": {
-   "aa_index": 36,
+  "muse-ember-1-1-max": {
+   "aa_index": 41,
    "context": "1M",
    "creator": "",
-   "name": "Muse Ember Max",
-   "slug": "muse-ember-max",
+   "name": "Muse Ember 1.1 Max",
+   "slug": "muse-ember-1-1-max",
    "variant": false
   },
   "muse-glimmer-high": {
@@ -472,6 +496,14 @@
    "slug": "nanbeige4-3-33b",
    "variant": false
   },
+  "nanbeige4-3-3b": {
+   "aa_index": 15,
+   "context": "524k",
+   "creator": "",
+   "name": "Nanbeige4.3-3B",
+   "slug": "nanbeige4-3-3b",
+   "variant": false
+  },
   "nemotron-3-5-lightning": {
    "aa_index": 6,
    "context": "1M",
@@ -494,6 +526,14 @@
    "creator": "",
    "name": "Nemotron 3 Ultra 550B A55B Reasoning",
    "slug": "nemotron-3-ultra-550b-a55b-reasoning",
+   "variant": false
+  },
+  "nex-n3-flash-preview-max": {
+   "aa_index": 30,
+   "context": "1M",
+   "creator": "",
+   "name": "Nex N3-Flash-Preview max",
+   "slug": "nex-n3-flash-preview-max",
    "variant": false
   },
   "north-mini-code": {
@@ -520,14 +560,6 @@
    "slug": "quasar-1-2-358b-max-based-on-glm-5-3",
    "variant": true
   },
-  "qwen3-8-27b-xhigh": {
-   "aa_index": 20,
-   "context": "256k",
-   "creator": "",
-   "name": "Qwen3.8 27B Xhigh",
-   "slug": "qwen3-8-27b-xhigh",
-   "variant": false
-  },
   "qwen3-8-flash-next": {
    "aa_index": 28,
    "context": "256k",
@@ -536,12 +568,28 @@
    "slug": "qwen3-8-flash-next",
    "variant": false
   },
+  "qwen4-35b-a3b-xhigh": {
+   "aa_index": 25,
+   "context": "984k",
+   "creator": "",
+   "name": "Qwen4 35B A3B Xhigh",
+   "slug": "qwen4-35b-a3b-xhigh",
+   "variant": false
+  },
   "qwen4-max": {
    "aa_index": 43,
    "context": "984k",
    "creator": "",
    "name": "Qwen4 Max",
    "slug": "qwen4-max",
+   "variant": false
+  },
+  "solar-mini-4-5": {
+   "aa_index": 24,
+   "context": "524k",
+   "creator": "",
+   "name": "Solar Mini 4.5",
+   "slug": "solar-mini-4-5",
    "variant": false
   },
   "solar-pro-4": {
@@ -560,14 +608,6 @@
    "slug": "step-5",
    "variant": false
   },
-  "step-5-preview": {
-   "aa_index": 29,
-   "context": "1M",
-   "creator": "",
-   "name": "Step 5 Preview",
-   "slug": "step-5-preview",
-   "variant": false
-  },
   "tencent-hy4": {
    "aa_index": 35,
    "context": "1M",
@@ -575,9 +615,17 @@
    "name": "Tencent Hy4",
    "slug": "tencent-hy4",
    "variant": false
+  },
+  "tencent-hy4-flash": {
+   "aa_index": 24,
+   "context": "1M",
+   "creator": "",
+   "name": "Tencent Hy4 Flash",
+   "slug": "tencent-hy4-flash",
+   "variant": false
   }
  },
- "scraped_at": "2026-11-30",
- "scraped_rows": 72,
+ "scraped_at": "2026-12-15",
+ "scraped_rows": 78,
  "source": "https://artificialanalysis.ai/leaderboards/models"
 }

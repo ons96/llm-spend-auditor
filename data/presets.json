@@ -13,7 +13,7 @@
     "monthly_input_m": 200,
     "monthly_output_m": 40,
     "needs": [],
-    "current_model": "gpt-6.2-astra"
+    "current_model": "gpt-6.3-astra"
   },
   {
     "id": "agency-content",
@@ -67,7 +67,7 @@
     "needs": [
       "long_context"
     ],
-    "current_model": "gpt-6.2-astra"
+    "current_model": "gpt-6.3-astra"
   },
   {
     "id": "translation",
