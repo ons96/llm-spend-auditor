@@ -115,3 +115,20 @@ def test_main_refuses_thin_page_and_writes_nothing(monkeypatch, tmp_path, capsys
     assert scrape_aa.main() == 1
     assert not out.exists()
     assert "refusing to write" in capsys.readouterr().err
+
+
+def test_main_accepts_current_live_row_count(monkeypatch, tmp_path):
+    out = tmp_path / "aa_scores.json"
+    monkeypatch.setattr(scrape_aa, "OUT", out)
+    monkeypatch.setattr(
+        scrape_aa, "fetch", lambda *a, **k: page(
+            [row(f"Model {i}", index=str(i + 1)) for i in range(44)]
+        )
+    )
+
+    assert scrape_aa.main() == 0
+    assert scrape_aa.json.loads(out.read_text())["scraped_rows"] == 44
+
+
+def test_main_floor_is_live_count_safe():
+    assert scrape_aa.MIN_ROWS <= 44

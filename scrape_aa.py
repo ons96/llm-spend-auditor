@@ -23,6 +23,9 @@ UA = (
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 OUT = Path(__file__).parent / "data" / "aa_scores.json"
+# AA currently scores ~44 models on the live index; keep a floor that still
+# catches a parser collapse after a redesign.
+MIN_ROWS = 20
 
 
 def slug(name: str) -> str:
@@ -115,7 +118,7 @@ def build(rows: list[dict]) -> dict:
 def main() -> int:
     html = fetch()
     rows = parse(html)
-    if len(rows) < 50:
+    if len(rows) < MIN_ROWS:
         print(f"refusing to write: only {len(rows)} rows parsed", file=sys.stderr)
         return 1
     scores = build(rows)
