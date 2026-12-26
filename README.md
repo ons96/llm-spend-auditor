@@ -75,9 +75,9 @@ or limit the run with `UI_BROWSERS=chromium,firefox npm run test:ui`.
 
 ## Coverage
 
-17 models have both an AA score and a published paid price, out of 1,879
-distinct model ids (1,810 with a paid price). Public price feeds lag model
-releases by weeks, so the page says "17 verified" rather than "1,879
+33 models have both an AA score and a published paid price, out of 2,272
+distinct model ids (2,186 with a paid price). Public price feeds lag model
+releases by weeks, so the page says "33 verified" rather than "2,272
 available". See `HANDOFF.md` for the schema, decisions and their rationale.
 
 The workloads in `data/presets.json` are illustrative, not client data.

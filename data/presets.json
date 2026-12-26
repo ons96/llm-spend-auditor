@@ -5,7 +5,7 @@
     "monthly_input_m": 60,
     "monthly_output_m": 6,
     "needs": [],
-    "current_model": "claude-sonnet-5-5"
+    "current_model": "gpt-6.2-sol"
   },
   {
     "id": "startup-chatbot",
@@ -31,7 +31,7 @@
     "needs": [
       "long_context"
     ],
-    "current_model": "gemini-4-argon"
+    "current_model": "gemini-4-hydrogen"
   },
   {
     "id": "rag-search",
@@ -41,7 +41,7 @@
     "needs": [
       "long_context"
     ],
-    "current_model": "claude-sonnet-5-5"
+    "current_model": "gpt-6.2-sol"
   },
   {
     "id": "coding-team-10",
@@ -49,7 +49,7 @@
     "monthly_input_m": 700,
     "monthly_output_m": 70,
     "needs": [],
-    "current_model": "claude-opus-5-5"
+    "current_model": "claude-fable-5-2"
   },
   {
     "id": "classifier-bulk",
@@ -57,7 +57,7 @@
     "monthly_input_m": 1000,
     "monthly_output_m": 5,
     "needs": [],
-    "current_model": "claude-sonnet-5-5"
+    "current_model": "claude-haiku-5-5"
   },
   {
     "id": "summarizer-daily",
@@ -75,7 +75,7 @@
     "monthly_input_m": 50,
     "monthly_output_m": 55,
     "needs": [],
-    "current_model": "minimax-m3-1-flash"
+    "current_model": "minimax-m4"
   },
   {
     "id": "hobbyist",
