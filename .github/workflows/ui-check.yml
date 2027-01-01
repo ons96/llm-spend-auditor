@@ -5,6 +5,9 @@ on:
     branches: [master]
     paths:
       - "index.html"
+      - "stats.html"
+      - "stats.js"
+      - "scrape_aa_stats.py"
       - "audit.js"
       - "audit.py"
       - "audit_request.py"

@@ -35,6 +35,9 @@ discounts that understate the bill.
 | Path | Role |
 |---|---|
 | `index.html`, `audit.js` | Static UI, all math in the browser, no build step |
+| `stats.html`, `stats.js` | Model stats page: every AA model with score, speed, latency, price, cost per task and the six business capability indexes |
+| `scrape_aa_stats.py` | Scrapes AA leaderboard + capability index pages -> `data/aa_stats.json` |
+| `data/aa_stats.json` | Exported model stats snapshot the stats page reads (committed) |
 | `audit.py` | Audit engine and JSON export (same math as `audit.js`) |
 | `etl.py` | LiteLLM prices + AA scores -> `data/prices.db` |
 | `scrape_aa.py` | Artificial Analysis leaderboard -> `data/aa_scores.json` |
@@ -52,7 +55,7 @@ discounts that understate the bill.
 
 ## Run
 
-    python3 -m http.server 8000     # open http://localhost:8000/
+    python3 -m http.server 8000     # open http://localhost:8000/ and /stats.html
     python3 -m pytest -q
 
 Opening `index.html` from the filesystem fails because browsers block `fetch`
@@ -70,10 +73,16 @@ or limit the run with `UI_BROWSERS=chromium,firefox npm run test:ui`.
 ## Regenerate the dataset
 
     python3 scrape_aa.py            # refuses to write under 50 rows
+    python3 scrape_aa_stats.py      # writes data/aa_stats.json (all models + business indexes)
     python3 etl.py --refresh        # busts the 24h price cache
     python3 audit.py --export       # writes data/prices.json
 
 ## Coverage
+
+Model stats page (`stats.html`): all 320 AA model variants, 105 with an
+intelligence index, and the six business capability indexes (Finance &
+Accounting, Strategy & Ops, Legal, Healthcare & Medical, Engineering,
+Economics) for the top ~30 models per index.
 
 33 models have both an AA score and a published paid price, out of 2,272
 distinct model ids (2,186 with a paid price). Public price feeds lag model

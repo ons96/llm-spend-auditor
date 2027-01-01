@@ -57,6 +57,9 @@ Files:
 | File | Role |
 |---|---|
 | `index.html` | Static UI: inputs, results table, shareable URL hash |
+| `stats.html`, `stats.js` | Model stats page: every AA model, score, speed, latency, price, cost per task, value and the six business capability indexes |
+| `scrape_aa_stats.py` | Scrapes AA leaderboard flight data + `/indexes/<slug>` pages -> `data/aa_stats.json` |
+| `data/aa_stats.json` | Committed model stats snapshot (320 models, 105 scored, capability indexes for the top ~30) |
 | `audit.js` | Browser port of the audit math (also loadable from node) |
 | `scrape_aa.py` | Scrapes AA leaderboard -> `data/aa_scores.json` |
 | `etl.py` | Live LiteLLM prices + AA scores -> `data/prices.db` |
@@ -100,6 +103,24 @@ data moved. Verified by manual dispatch on 2026-11-02: every step passed and
 no data changed, including the AA scrape from a GitHub runner. A separate
 push-triggered workflow (`ui-check.yml`) runs the browser smoke test and
 pytest whenever the page, data or tests change.
+
+### Model stats page (added 2026-12-30)
+
+`stats.html` answers "which model should a business use for this kind of work,
+and what does it cost": intelligence index, six business capability indexes
+(Finance & Accounting, Strategy & Ops, Legal, Healthcare & Medical,
+Engineering, Economics), output speed, time to first token, $/M in and out,
+blended price (3:1), value (index points per blended $), cost per task,
+non-hallucination rate and context window. Every one of the 320 model variants
+AA lists is shown, including the unscored ones; missing values render as "-"
+and sort last.
+
+`scrape_aa_stats.py` reads AA's server-rendered Next.js flight data
+(`self.__next_f.push([1,"..."])`) from the model leaderboard and from the six
+`/indexes/<slug>` pages. Capability index rows are merged to base models by
+exact model name. The scraper is stdlib-only and refuses to write fewer than
+100 base models, fewer than 50 intelligence scores, or fewer than 10 rows on
+any capability page. `data/aa_scores.json` and the audit engine are untouched.
 
 ## Data sources
 

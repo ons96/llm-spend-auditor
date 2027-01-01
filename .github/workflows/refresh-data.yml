@@ -30,6 +30,9 @@ jobs:
         # Refuses to write under 50 parsed rows, so a redesign fails loudly.
         run: python scrape_aa.py
 
+      - name: Scrape Artificial Analysis model stats
+        run: python scrape_aa_stats.py
+
       - name: Rebuild the price table
         run: python etl.py --refresh
 
@@ -41,12 +44,12 @@ jobs:
 
       - name: Commit if the data moved
         run: |
-          if git diff --quiet -- data/aa_scores.json data/prices.json; then
+          if git diff --quiet -- data/aa_scores.json data/aa_stats.json data/prices.json; then
             echo "No data changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/aa_scores.json data/prices.json
+          git add data/aa_scores.json data/aa_stats.json data/prices.json
           git commit -m "chore: refresh AA scores and prices"
           git push
